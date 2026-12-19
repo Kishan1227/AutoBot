@@ -1,4 +1,4 @@
-# 🤖 DR. STREET - Red Line Following Robot
+# 🤖 DR. STREET - Navigation Robot
 
 DR. STREET is an autonomous and manually controlled robot
 powered by Raspberry Pi 4 and ESP32. It uses computer vision
